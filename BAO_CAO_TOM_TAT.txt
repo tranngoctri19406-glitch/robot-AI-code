@@ -1,0 +1,32 @@
+TEN DE TAI:
+Mo phong robot giao hang trong kho su dung thuat toan tim duong A*, BFS va Dijkstra
+
+1. LY DO CHON DE TAI
+Trong cac kho hang hien dai, robot tu hanh duoc su dung de van chuyen hang hoa tu khu vuc lay hang den khu vuc dong goi/giao hang. Bai toan quan trong la tim duong di ngan nhat, tranh ke hang va vat can. De tai nay ung dung cac thuat toan tim duong co ban trong tri tue nhan tao de mo phong qua trinh do.
+
+2. MUC TIEU
+- Xay dung ban do kho hang 2D dang luoi.
+- Mo phong robot, don hang, ke hang va vat can.
+- Cai dat va so sanh A*, BFS, Dijkstra.
+- Hien thi duong di toi uu va thong ke hieu nang.
+
+3. DOI TUONG TRONG HE THONG
+- Robot: diem xuat phat.
+- Don hang: diem dich.
+- Ke hang: vat can khong the di qua.
+- O trong: khu vuc robot co the di chuyen.
+- Duong di: lo trinh robot di tu start den goal.
+
+4. THUAT TOAN
+- BFS: tim kiem theo chieu rong, dam bao duong ngan tren luoi khong trong so.
+- Dijkstra: tim duong ngan nhat theo chi phi, phu hop khi mo rong sang ban do co trong so.
+- A*: ket hop chi phi da di va heuristic Manhattan, thuong duyet it o hon BFS/Dijkstra.
+
+5. THONG KE DANH GIA
+- Do dai duong di.
+- So o da duyet.
+- Thoi gian xu ly CPU.
+- Thoi gian giao hang uoc tinh voi toc do robot 1.2m/s.
+
+6. KET LUAN
+De tai da mo phong duoc bai toan robot giao hang trong kho. Ket qua cho thay A* thuong hieu qua hon ve so o can duyet nho heuristic Manhattan. BFS phu hop ban do khong trong so, con Dijkstra phu hop khi mo rong sang moi truong co trong so.

@@ -1,0 +1,18 @@
+HUONG DAN DONG GOI VA NOP BAI
+
+Thu muc nay gom:
+1. main.py                 File code chinh
+2. requirements.txt        Thu vien can cai
+3. run.bat                 Bam de chay nhanh
+4. install_dependencies.bat Cai pygame
+5. README.md               Huong dan su dung
+6. screenshots/            Thu muc luu anh khi bam nut SAVE trong app
+
+Cach chay:
+- Mo thu muc MazeSolver_AStar_Project
+- Bam install_dependencies.bat neu chua cai pygame
+- Bam run.bat de chay chuong trinh
+
+Khi nop bai:
+- Nen nop ca thu muc hoac file zip nay
+- Neu thay co yeu cau bao cao/slide, can nop them file Word va PowerPoint rieng
